@@ -1,0 +1,437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+    <None Include="res\MistControl2.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\MistControl2Doc.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\MistControl2.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\LED 점멸 버튼.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\버튼눌림.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\LED 점멸 중.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\교동연륙교배경.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\빨강신호등.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\초록신호등.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\bitmap1.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\접속X.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\접속중.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\교동연륙교.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\900.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\950.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\자동.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\수동.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\경보.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\정상.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\950수정.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전송.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\노랑신호등.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\검정신호등.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전송2.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\연결중2.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\연결끊김2.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\그래프1.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\교동950수정.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\그래프수정.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\그래프최종.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\교동베이스.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\교동안개베이스.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\ON.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\OFF.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전송중.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\MistControl시리얼통신\MistControl2\res\자동.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\MistControl시리얼통신\MistControl2\res\수동.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전송에러.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전송중2.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전송3.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\교동안개베이스수정.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\설정.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\접속끊김.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\감소.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\증가.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\웅진대교베이스.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\웅진대교안개베이스.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\웅진대교베이스2.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\웅진대교안개2.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\웅진그래프.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\순차점멸식.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\순차점멸식ON.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전체점멸식.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\전체점멸식ON.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\점등식.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\점등식ON.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\안개시선유도등 남한강대교_베이스.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\bitmap7.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\안개시선유도등 남한강대교_안개_베이스.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\안개시선유도등 내린천대교.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="res\안개시선유도등 내린천대교_안개.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="MistControl2.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistControl2Doc.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistControl2View.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="BackGround.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Common.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="StringManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="LampConditionButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="SetupButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ToggleButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ControlModeButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistLampArray.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Plot.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistLamp.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistListCtrl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveFileManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="TimerButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="IniFileManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgSerialSetup.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgCdmaSetup.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ConnectImageBox.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Connector.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistControl2Model.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="EthernetProtocolManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="DBManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgEthernetSetup.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="DualImageButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="EthernetConnector.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CDMAConnector.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ATProtocolManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CommThread.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MistControlInfo.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="EthernetMistControlModel.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CDMAMistControlModel.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="SecondTimer.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MainViewPtr.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MistControl2.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistControl2Doc.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="BackGround.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistControl2View.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="StringManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="LampConditionButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="SetupButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ToggleButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ControlModeButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistLamp.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistLampArray.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Plot.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistListCtrl.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="TimerButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="IniFileManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgSerialSetup.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgCdmaSetup.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveFileManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ConnectImageBox.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Connector.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="EthernetProtocolManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgEthernetSetup.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistControl2Model.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="DBManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="DualImageButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="EthernetConnector.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CDMAConnector.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ATProtocolManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CommThread.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MistControlInfo.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CDMAMistControlModel.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="EthernetMistControlModel.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MainViewPtr.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="SecondTimer.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MistControl2.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

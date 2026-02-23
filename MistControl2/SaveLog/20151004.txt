@@ -1,0 +1,44 @@
+에러메시지 : Disconnect to CDMA ERROR
+에러메시지 : Disconnect to CDMA ERROR
+에러메시지 : Disconnect to CDMA ERROR
+2015년 10월 04일 11시 26분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Disconnect to CDMA ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+2015년 10월 04일 11시 31분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Controller Message Format ERROR
+2015년 10월 04일 11시 46분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off
+에러메시지 : Disconnect to CDMA ERROR
+에러메시지 : Disconnect to CDMA ERROR
+에러메시지 : Disconnect to CDMA ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Controller Message Format ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+에러메시지 : ERROR Tranmit Time Expired
+에러메시지 : ERROR 007:0~007:2
+에러메시지 : ERROR Tranmit Time Expired
+에러메시지 : ERROR 007:0~007:2
+에러메시지 : ERROR Tranmit Time Expired
+에러메시지 : ERROR 007:0~007:2
+에러메시지 : ERROR Tranmit Time Expired
+에러메시지 : Send to Wrong Phone Number ERROR
+에러메시지 : Send to Wrong Phone Number ERROR
+2015년 10월 04일 13시 26분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off
+2015년 10월 04일 13시 27분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off
+2015년 10월 04일 13시 27분, 임계거리:00500, 가시거리:04000, 제어모드:자동, 램프상태:Off
+2015년 10월 04일 13시 28분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:On
+에러메시지 : Controller Message Format ERROR
+2015년 10월 04일 13시 36분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off
+에러메시지 : ERROR Tranmit Time Expired
+에러메시지 : ERROR Tranmit Time Expired
+2015년 10월 04일 14시 13분, 임계거리:00500, 가시거리:04000, 제어모드:수동, 램프상태:Off

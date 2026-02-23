@@ -1,0 +1,433 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="64bit|Win32">
+      <Configuration>64bit</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="64bit|x64">
+      <Configuration>64bit</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{DF068082-C5BF-407D-ADD5-7A3309C7861C}</ProjectGuid>
+    <RootNamespace>MistControl2</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <ProjectName>MistControlCMDA</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='64bit|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='64bit|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='64bit|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='64bit|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='64bit|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='64bit|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\project\CppProject\MistControlEthernet\MistControl2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>lib\chartdir60.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_CDMA;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='64bit|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='64bit|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="..\..\MistControl시리얼통신\MistControl2\res\수동.bmp" />
+    <None Include="..\..\MistControl시리얼통신\MistControl2\res\자동.bmp" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\900.bmp" />
+    <None Include="res\950.bmp" />
+    <None Include="res\950수정.bmp" />
+    <None Include="res\bitmap1.bmp" />
+    <None Include="res\bitmap7.bmp" />
+    <None Include="res\LED 점멸 버튼.bmp" />
+    <None Include="res\LED 점멸 중.bmp" />
+    <None Include="res\MistControl2.ico" />
+    <None Include="res\MistControl2.rc2" />
+    <None Include="res\MistControl2Doc.ico" />
+    <None Include="res\OFF.bmp" />
+    <None Include="res\ON.bmp" />
+    <None Include="res\감소.bmp" />
+    <None Include="res\검정신호등.bmp" />
+    <None Include="res\경보.bmp" />
+    <None Include="res\교동950수정.bmp" />
+    <None Include="res\교동베이스.bmp" />
+    <None Include="res\교동안개베이스.bmp" />
+    <None Include="res\교동안개베이스수정.bmp" />
+    <None Include="res\교동연륙교.bmp" />
+    <None Include="res\교동연륙교배경.bmp" />
+    <None Include="res\그래프1.bmp" />
+    <None Include="res\그래프수정.bmp" />
+    <None Include="res\그래프최종.bmp" />
+    <None Include="res\노랑신호등.bmp" />
+    <None Include="res\버튼눌림.bmp" />
+    <None Include="res\빨강신호등.bmp" />
+    <None Include="res\설정.bmp" />
+    <None Include="res\수동.bmp" />
+    <None Include="res\순차점멸식.bmp" />
+    <None Include="res\순차점멸식ON.bmp" />
+    <None Include="res\안개시선유도등 남한강대교_베이스.bmp" />
+    <None Include="res\안개시선유도등 남한강대교_안개_베이스.bmp" />
+    <None Include="res\안개시선유도등 내린천대교.bmp" />
+    <None Include="res\안개시선유도등 내린천대교_안개.bmp" />
+    <None Include="res\연결끊김2.bmp" />
+    <None Include="res\연결중2.bmp" />
+    <None Include="res\웅진그래프.bmp" />
+    <None Include="res\웅진대교베이스.bmp" />
+    <None Include="res\웅진대교베이스2.bmp" />
+    <None Include="res\웅진대교안개2.bmp" />
+    <None Include="res\웅진대교안개베이스.bmp" />
+    <None Include="res\자동.bmp" />
+    <None Include="res\전송.bmp" />
+    <None Include="res\전송2.bmp" />
+    <None Include="res\전송3.bmp" />
+    <None Include="res\전송에러.bmp" />
+    <None Include="res\전송중.bmp" />
+    <None Include="res\전송중2.bmp" />
+    <None Include="res\전체점멸식.bmp" />
+    <None Include="res\전체점멸식ON.bmp" />
+    <None Include="res\점등식.bmp" />
+    <None Include="res\점등식ON.bmp" />
+    <None Include="res\접속X.bmp" />
+    <None Include="res\접속끊김.bmp" />
+    <None Include="res\접속중.bmp" />
+    <None Include="res\정상.bmp" />
+    <None Include="res\증가.bmp" />
+    <None Include="res\초록신호등.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ATProtocolManager.h" />
+    <ClInclude Include="BackGround.h" />
+    <ClInclude Include="CDMAConnector.h" />
+    <ClInclude Include="CDMAMistControlModel.h" />
+    <ClInclude Include="Common.h" />
+    <ClInclude Include="CommThread.h" />
+    <ClInclude Include="ConnectImageBox.h" />
+    <ClInclude Include="ControlModeButton.h" />
+    <ClInclude Include="DBManager.h" />
+    <ClInclude Include="DlgCdmaSetup.h" />
+    <ClInclude Include="DlgEthernetSetup.h" />
+    <ClInclude Include="DlgSerialSetup.h" />
+    <ClInclude Include="Connector.h" />
+    <ClInclude Include="DualImageButton.h" />
+    <ClInclude Include="EthernetConnector.h" />
+    <ClInclude Include="EthernetMistControlModel.h" />
+    <ClInclude Include="EthernetProtocolManager.h" />
+    <ClInclude Include="IniFileManager.h" />
+    <ClInclude Include="LampConditionButton.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MainViewPtr.h" />
+    <ClInclude Include="MistControl2.h" />
+    <ClInclude Include="MistControl2Doc.h" />
+    <ClInclude Include="MistControl2Model.h" />
+    <ClInclude Include="MistControl2View.h" />
+    <ClInclude Include="MistLamp.h" />
+    <ClInclude Include="MistLampArray.h" />
+    <ClInclude Include="MistControlInfo.h" />
+    <ClInclude Include="MistListCtrl.h" />
+    <ClInclude Include="SecondTimer.h" />
+    <ClInclude Include="Plot.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SaveFileManager.h" />
+    <ClInclude Include="SetupButton.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="StringManager.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TimerButton.h" />
+    <ClInclude Include="ToggleButton.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ATProtocolManager.cpp" />
+    <ClCompile Include="BackGround.cpp" />
+    <ClCompile Include="CDMAConnector.cpp" />
+    <ClCompile Include="CDMAMistControlModel.cpp" />
+    <ClCompile Include="CommThread.cpp" />
+    <ClCompile Include="ConnectImageBox.cpp" />
+    <ClCompile Include="Connector.cpp" />
+    <ClCompile Include="ControlModeButton.cpp" />
+    <ClCompile Include="DBManager.cpp" />
+    <ClCompile Include="DlgCdmaSetup.cpp" />
+    <ClCompile Include="DlgEthernetSetup.cpp" />
+    <ClCompile Include="DlgSerialSetup.cpp" />
+    <ClCompile Include="DualImageButton.cpp" />
+    <ClCompile Include="EthernetConnector.cpp" />
+    <ClCompile Include="EthernetMistControlModel.cpp" />
+    <ClCompile Include="EthernetProtocolManager.cpp" />
+    <ClCompile Include="IniFileManager.cpp" />
+    <ClCompile Include="LampConditionButton.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MainViewPtr.cpp" />
+    <ClCompile Include="MistControl2.cpp" />
+    <ClCompile Include="MistControl2Doc.cpp" />
+    <ClCompile Include="MistControl2Model.cpp" />
+    <ClCompile Include="MistControl2View.cpp" />
+    <ClCompile Include="MistLamp.cpp" />
+    <ClCompile Include="MistLampArray.cpp" />
+    <ClCompile Include="MistControlInfo.cpp" />
+    <ClCompile Include="MistListCtrl.cpp" />
+    <ClCompile Include="SecondTimer.cpp" />
+    <ClCompile Include="Plot.cpp" />
+    <ClCompile Include="SaveFileManager.cpp" />
+    <ClCompile Include="SetupButton.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='64bit|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='64bit|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="StringManager.cpp" />
+    <ClCompile Include="TimerButton.cpp" />
+    <ClCompile Include="ToggleButton.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MistControl2.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="MistControl2.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
